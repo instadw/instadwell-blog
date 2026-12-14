@@ -28,6 +28,7 @@ faq:
     answer: "Very important. Shorter commute means safer travel (less late travel), more time for rest, and less stress. Choose a PG that balances cost and commute to your workplace or college."
   - question: "What should I do if problems arise after moving in?"
     answer: "First, address them with management in writing (email/WhatsApp) so there's a record. If unresolved, refer to the lease agreement terms. If serious (safety, health issues), consider moving out in the notice period if allowed."
+last_modified_at: 2026-12-14T10:00:00.000+05:30
 ---
 
 ## Table of Contents
@@ -111,7 +112,7 @@ Let’s break down the major criteria you should check and why each matters. The
 
 ### Security & Infrastructure
 
-* **Entrance security**: Gate, watchman 24/7, CCTV cameras, biometric or key-card access. Especially for female PGs, this is non-negotiable. 
+* **Entrance security**: Gate, watchman 24/7, CCTV cameras, biometric or key-card access. Especially for female PGs, this is non-negotiable. In Hyderabad's IT corridor, our [ladies PG in Madhapur](https://instadwell.com/ladies-pg-in-madhapur) page compares security features building by building. 
 * **Building standards**: Proper fire exit signs, working lifts (if multistorey), safe electrical wiring, power backup.
 * **Room safety**: Locks on doors/windows, secure balcony or windows if on higher floors, no obvious risk of break-in.
 * **Reviews regarding safety**: Check what other tenants say about late-night safety, guest policy, staff behaviour.

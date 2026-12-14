@@ -7,6 +7,7 @@ permalink: /living-in-kochi-guide
 author: Sanchit
 category: PG & Hostel & Co-living
 date: 2026-9-22T09:14:00.000+05:30
+last_modified_at: 2026-12-14T10:00:00.000+05:30
 ---
 
 **TL;DR: Living in Kochi comes down to your commute. Kakkanad and Infopark suit IT workers but have no standard metro yet, Vyttila is the cross-city mobility hub, and MG Road and Marine Drive are central but pricier. This guide covers which area fits you, an honest PG vs flat cost breakdown, Water Metro fares for the Kakkanad commute, deposit and notice-period norms, and what local renters actually report.**
@@ -161,4 +162,4 @@ The Water Metro's Vyttila-Kakkanad route costs Rs. 30 per journey, takes about 2
 
 ## Ready to Find a Room in Kochi?
 
-Compare every verified [PG in Kochi](https://instadwell.com/pg-in-kochi) across Infopark, Kakkanad and Kalamassery, with live starting prices and zero brokerage.
+Compare every verified [coliving PG in Kochi](https://instadwell.com/pg-in-kochi) across Infopark, Kakkanad and Kalamassery, with live starting prices and zero brokerage.

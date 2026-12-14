@@ -7,7 +7,7 @@ permalink: /living-in-hsr-layout-guide
 author: Sanchit
 category: Accommodation
 date: 2026-2-01T09:14:00.000+05:30
-last_modified_at: 2026-10-21T10:00:00.000+05:30
+last_modified_at: 2026-12-14T10:00:00.000+05:30
 faq:
   - question: "Which sector of HSR Layout is best to live in?"
     answer: "Sectors 1, 2 and 3 are the quietest and greenest, and suit NIFT students and professionals who want calm evenings. Sector 4 is the busiest, with cafes and pubs. Sectors 6 and 7 are the most affordable and closest to Silk Board."
@@ -134,7 +134,7 @@ Rent rows use our October 2026 listing data. The other rows are estimates for on
 | Mess subscription near NIFT | from about Rs. 3,000 |
 | Autos and cabs | Rs. 1,000 to Rs. 2,500 |
 
-Deposits with managed operators are usually 1 to 2 months. For city-wide benchmarks, see the [Bangalore PG Rent 2026 guide](https://instadwell.com/blog/bangalore-pg-rent-guide). For live prices by property, see [PG in HSR Layout](https://instadwell.com/pg-in-hsr-layout).
+Deposits with managed operators are usually 1 to 2 months. For city-wide benchmarks, see the [Bangalore PG Rent 2026 guide](https://instadwell.com/blog/bangalore-pg-rent-guide). For live prices by property, see the HSR Layout page linked above.
 
 ---
 
