@@ -10,10 +10,10 @@ redirect_from:
 author: Sanchit
 category: Student Accommodation
 date: 2026-8-16T09:14:00.000+05:30
-last_modified_at: 2026-12-14T10:00:00.000+05:30
+last_modified_at: 2026-12-18T11:30:00.000+05:30
 ---
 
-**TL;DR:** Q City is a private tech park township in Hyderabad's Financial District, next to Gachibowli and almost on top of the Nanakramguda ORR interchange. Living nearby means a walk to work for TCS, Vodafone Idea, Coforge and the other Q City tenants, but a 35 to 60 minute peak-hour drive to HITEC City. Rooms sit in four pockets around it: Q City itself, Gowlidoddi, Gopanpally and Journalist Colony. Branded PG starting rents across the belt run Rs. 7,499 to Rs. 10,742, with a median of Rs. 9,799, about Rs. 1,700 below Gachibowli.
+**TL;DR:** Q City is a private tech park township in Hyderabad's Financial District, next to Gachibowli and almost on top of the Nanakramguda ORR interchange. Living nearby means a walk to work for TCS, Vodafone Idea, Coforge and the other Q City tenants, but a 35 to 60 minute peak-hour drive to HITEC City. Rooms sit in four pockets around it: Q City itself, Gowlidoddi, Gopanpally and Journalist Colony. Branded PG starting rents across the belt run Rs. 7,499 to Rs. 10,742, with a median of Rs. 9,799, about Rs. 1,700 below Gachibowli. To compare rooms around the park, see [PG in Q City](https://instadwell.com/pg-in-q-city).
 
 **Jump ahead:**
 - [What Q City Is](#what-q-city-is)
