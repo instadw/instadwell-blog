@@ -51,7 +51,7 @@ faq:
     answer: "In 2026, most Stanza Living contracts carry a lock-in period of 6 to 11 months. Leaving before this period usually results in the forfeiture of your entire security deposit."
   - question: "Are there hidden charges in Indian co-living?"
     answer: "Yes. Watch out for onboarding fees and security processing holds charged at move-in. Always check if your electricity is billed at domestic rates or marked-up commercial rates via pre-paid meters."
-last_modified_at: 2026-12-14T10:00:00.000+05:30
+last_modified_at: 2026-12-21T13:30:00.000+05:30
 ---
 
 ## About Coliving in India
@@ -706,6 +706,7 @@ Looking for a specific city? We have detailed guides with verified,
 - [Best PGs and Co-living in Pune](https://instadwell.com/best-pgs-and-co-living-spaces-in-pune)
 - [Best PGs and Co-living in Chennai](https://instadwell.com/best-pgs-and-co-living-spaces-in-chennai)
 - [Best PGs and Co-living in Delhi](https://instadwell.com/best-pgs-and-co-living-spaces-in-delhi)
+- [PG in Saket, Delhi](https://instadwell.com/pg-in-saket)
 - [Best PGs and Co-living in Ahmedabad](https://instadwell.com/best-pgs-and-co-living-spaces-in-ahmedabad)
 - [Best PGs and Co-living in Coimbatore](https://instadwell.com/best-pgs-and-co-living-spaces-in-coimbatore)
 
