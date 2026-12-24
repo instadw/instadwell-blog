@@ -237,7 +237,7 @@ Known as the "vibe" capital, offering better lifestyle amenities and proximity t
 
 ### PG near Laxmi Nagar
 The ultimate hub for CA aspirants, extremely cheap but very congested, with the lowest single room rents of any major Delhi hub, matching the East Delhi range in the pricing guide above. The Blue Line (Laxmi Nagar Metro) gives direct access to CP and Noida. 
-The trade-off: the area is dense, power cuts are frequent, and street safety after 10pm is inconsistent. [Search PGs in Laxmi Nagar ](https://instadwell.com/search?lat=28.637189&lng=77.2756522&location=Laxmi+Nagar%2C+Delhi%2C+India&city=Delhi&country=India)
+The trade-off: the area is dense, power cuts are frequent, and street safety after 10pm is inconsistent. [PG in Laxmi Nagar](https://instadwell.com/pg-in-laxmi-nagar)
 
 ### PG near Karol Bagh / Patel Nagar
 The UPSC heartland of West Delhi. Rents are rising, so many students are shifting to West Patel Nagar for better value, within the West Delhi range in the pricing guide above. Karol Bagh Metro (Blue Line) is the anchor, and the area has a dense ecosystem of coaching institutes, stationers, and mess options built around the UPSC preparation cycle. [Search PGs in Karol Bagh ](https://instadwell.com/search?lat=28.6514&lng=77.1907&location=Karol+Bagh%2C+New+Delhi&city=Delhi&country=India)
@@ -320,7 +320,7 @@ Finding a PG or co-living space in Delhi doesn't have to mean dealing with broke
 - Student? Head to [North Campus](/blog/top-10-co-living-spaces-in-north-campus-and-gtb-nagar-living-guide-2026) or [Satya Niketan](/blog/pg-in-satya-niketan-delhi).
 - UPSC Aspirant? Go straight to [Mukherjee Nagar](/blog/top-10-co-living-spaces-in-mukherjee-nagar-the-upsc-aspirants-reality-guide).
 - Professional? Look at [Saket](https://instadwell.com/pg-in-saket).
-- On a Budget? Explore [Laxmi Nagar](https://instadwell.com/search?lat=28.637189&lng=77.2756522&location=Laxmi%20Nagar%2C%20Delhi%2C%20India&city=Delhi&country=India).
+- On a Budget? Explore [PG in Laxmi Nagar](https://instadwell.com/pg-in-laxmi-nagar).
 
 [Search All Verified PGs in Delhi ](https://instadwell.com/best-pgs-and-co-living-spaces-in-delhi)
 
